@@ -1,0 +1,4 @@
+# Keep CSV bytes exactly as written (UTF-8 with BOM, CRLF from the csv module)
+*.csv -text
+*.ttf binary
+*.cmd text eol=crlf
